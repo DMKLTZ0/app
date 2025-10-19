@@ -1,5 +1,6 @@
 from pydantic import BaseModel, Field
 from datetime import datetime
+from typing import Optional
 import uuid
 
 class ChatMessage(BaseModel):
@@ -21,5 +22,3 @@ class ChatMessageResponse(BaseModel):
     message: str
     type: str
     timestamp: str
-
-from typing import Optional
