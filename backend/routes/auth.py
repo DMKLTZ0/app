@@ -72,7 +72,7 @@ async def login(user: UserLogin, database: AsyncIOMotorDatabase = Depends(get_db
         }
     }
 
-async def get_current_user(credentials: HTTPAuthCredentials = Depends(security), database: AsyncIOMotorDatabase = Depends(get_db)):
+async def get_current_user(credentials = Depends(security), database: AsyncIOMotorDatabase = Depends(get_db)):
     token = credentials.credentials
     payload = decode_token(token)
     
