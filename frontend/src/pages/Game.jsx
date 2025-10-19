@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { Button } from '../components/ui/button';
 import GameCanvas from '../components/GameCanvas';
 import StatsPanel from '../components/StatsPanel';
 import InventoryPanel from '../components/InventoryPanel';
